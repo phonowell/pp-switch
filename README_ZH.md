@@ -4,6 +4,8 @@
 
 # pp-switch
 
+**[已于 2026 年 12 月 29 日停止维护](docs/FINAL_STATUS.md)**
+
 **Pure Provider Switch. 明确切换连接，配置始终归你。**
 
 保存 API 连接并一键切换，省去反复手动编辑客户端配置。

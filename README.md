@@ -4,6 +4,8 @@
 
 # pp-switch
 
+**[Maintenance ended on December 29, 2026](docs/FINAL_STATUS.md)**
+
 **Pure Provider Switch. Your setup stays yours.**
 
 Switch saved API connections without repeatedly editing client configuration files.

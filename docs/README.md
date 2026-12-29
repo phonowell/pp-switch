@@ -5,6 +5,7 @@ Use each document for its assigned purpose; keep versioned evidence separate.
 
 | Need | Document |
 | --- | --- |
+| Maintenance | [Final project status](FINAL_STATUS.md) |
 | Product/download | [English](../README.md) · [简体中文](../README_ZH.md) · [Deutsch](../README_DE.md) |
 | Setup/usage | [English](user-guide.md) · [中文](user-guide-zh.md) |
 | Behavior/write boundaries | [Canonical spec](../SPEC.md) |

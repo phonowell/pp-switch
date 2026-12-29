@@ -4,6 +4,8 @@
 
 # pp-switch
 
+**[Wartung am 29. Dezember 2026 eingestellt](docs/FINAL_STATUS.md)**
+
 **Pure Provider Switch. Deine Konfiguration bleibt deine.**
 
 Gespeicherte API-Verbindungen wechseln, ohne ständig Client-Konfigurationsdateien zu bearbeiten.
