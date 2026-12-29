@@ -62,4 +62,4 @@ never handmade substitutes or font glyphs. Preserve native OS chrome and the PPS
 Chinese functional checks only; other locales style only. Reuse passed checks
 when inputs are unchanged; visual review is the last fallback.
 
-浏览器自动化工具统一使用全局 skill `~/.agents/skills/browser-workflow/SKILL.md`；项目原有验收禁令与业务入口继续适用。
+浏览器自动化按任务选择工具和业务入口，可参考全局 skill `~/.agents/skills/browser-workflow/SKILL.md`。
